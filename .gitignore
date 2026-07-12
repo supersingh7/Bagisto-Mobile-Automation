@@ -1,26 +1,18 @@
-# Dependencies
 node_modules/
 
-# Allure
 allure-results/
 allure-report/
 
-# Reports
-reports/
 logs/
 screenshots/
+reports/
 
-# Build
 dist/
 
-# IDE
 .vscode/
-.vs/
+
 .idea/
 
-# Logs
 *.log
 
-# OS files
 .DS_Store
-Thumbs.db
