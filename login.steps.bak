@@ -1,0 +1,25 @@
+import { Given, When, Then } from '@wdio/cucumber-framework';
+import LoginPage from '../../pages/LoginPage';
+import PermissionsPage from '../../pages/PermissionsPage';
+
+Given('I launch the application', async () => {
+    await PermissionsPage.allowNotificationsIfDisplayed();
+});
+
+
+
+When('I enter valid username and password', async () => {
+
+    await LoginPage.login(
+        'pauldoe@example.com',
+        'admin123'
+    );
+
+});
+
+Then('Home page should be displayed', async () => {
+
+});
+
+
+
